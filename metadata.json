@@ -1,0 +1,6 @@
+{
+  "name": "N-Queens Algorithm Visualizer",
+  "description": "A modern dark-themed N-Queens Algorithm Visualizer featuring interactive puzzle solvers, statistics, explanation panels, and complete object-oriented Java Swing class implementations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

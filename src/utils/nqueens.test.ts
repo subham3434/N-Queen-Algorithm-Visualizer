@@ -30,7 +30,6 @@ test('N-Queens metrics tracking and board limits (4 to 14)', () => {
   assert.ok(stats.validPlacements > 0, 'Should track valid placements');
   assert.ok(stats.backtrackingOperations > 0, 'Should track backtracking operations');
 
-  // Test range boundary (4 to 14)
   solver.setN(14);
   assert.equal(solver.getN(), 14);
 });
